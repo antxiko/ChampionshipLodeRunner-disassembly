@@ -1,0 +1,76 @@
+# Puntos de entrada que el trazado NO puede deducir solo.
+0x4004   # INIT, en la cabecera del cartucho
+0x40BB   # 40B5 lo pone en HL, 55A7 lo guarda en la pila y 55E2 salta a el: empieza la demostracion
+0x43EA   # H.TIMI: 409E-40A1 escribe "jp 43EA" en 0xFD9A
+0x69B9   # H.TIMI mientras el menu de ESC: 6933-6936 y 7085-7088
+0x5651   # 562E-5631 lo deja en E94C: vuelta de la caida en la demostracion (jp (hl) en 4872)
+0x5657   # 5634-5637 lo deja en E94E: vuelta de la caida en la demostracion (jp (hl) en 4860)
+0x55E7   # 40BB la deja en E93D: 40D4..40D9 y 40FF saltan a ella con jp (hl)
+0x5497   # paso 0 del rotulo final: 42F7 lo deja en E8E4 y 5496 salta (jp (hl))
+0x54A2   # paso 1 del rotulo final: 5524 suma 11 a E8E4
+0x54AD   # paso 2 del rotulo final
+0x54B8   # paso 3 del rotulo final
+0x54C3   # paso 4 del rotulo final
+0x54CE   # paso 5 del rotulo final
+0x54D9   # paso 6 del rotulo final
+0x54E4   # paso 7 del rotulo final
+0x54EF   # paso 8 del rotulo final
+0x54FA   # paso 9 del rotulo final
+0x5505   # paso 10 del rotulo final
+0x5510   # paso 11 del rotulo final
+0x609E   # 6098 lo pasa en BC a 624F, que lo mete en la pila y salta (jp (hl) en 626C)
+0x60CB   # 60C5 lo pasa en BC a 624F
+0x650B   # 6505 lo pasa en BC a 624F
+0x6350   # tabla de ordenes de los guardias 0x62F7, jp (hl) en 62F6, entrada 0
+0x6358   # tabla de ordenes de los guardias 0x62F7, entrada 1
+0x63E6   # tabla de ordenes de los guardias 0x62F7, entrada 2
+0x6474   # tabla de ordenes de los guardias 0x62F7, entrada 3
+0x64D7   # tabla de ordenes de los guardias 0x62F7, entrada 4
+0x647B   # tabla de ordenes de los guardias 0x62F7, entrada 5
+0x6967   # 696D: a donde se vuelve si la tecla no esta en la tabla (jp (hl) en 6D9C)
+0x6AA3   # tabla de teclas del menu 0x6A8B, jp (hl) en 6D93: la A
+0x6AEA   # tabla de teclas del menu 0x6A8B: la L
+0x6B03   # tabla de teclas del menu 0x6A8B: la H
+0x6B1C   # tabla de teclas del menu 0x6A8B: ESC
+0x6B35   # tabla de teclas del menu 0x6A8B: la S
+0x6AA9   # tabla de teclas del menu 0x6A8B: la C
+# Codigo que nadie llama: ni call ni jp ni jr ni direccion en ninguna tabla (tests/test_listado.py lo busca en la ROM)
+0x50E9
+0x58F4
+0x6DF4
+0x6E00
+0x6E0F
+0x6E25
+0x6E72
+0x6E8B
+0x6EED
+0x6EF2
+0x6EF7
+0x6EFC
+0x6F01
+0x6F06
+0x6F0B
+0x6F10
+0x6F15
+0x6F1A
+0x6F1F
+0x6F24
+0x6F29
+0x6F2E
+0x6F33
+0x6F38
+0x6F3D
+0x6F42
+0x6F47
+0x6F4C
+0x6F51
+0x6F56
+0x6F57
+0x6F66
+0x6F72
+0x6FA4
+0x6FFD
+0x7003
+0x7017
+0x7028
+0x7057
