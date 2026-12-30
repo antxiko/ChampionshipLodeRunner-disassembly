@@ -30,9 +30,12 @@ There are sixty passwords in the list, but the game only searches the first 59 (
 
 Between the drawings and level 1 there are **233 bytes nobody uses** (0x8217). Almost all are instructions, but **from another program**: they move objects and call routines that do not exist in this cartridge. They are cut off in the middle of an instruction right where level 1 begins.
 
-We searched for those bytes in more than 35,000 images of cartridges, disks and tapes. Whole, they are only in copies of this game. But in pieces, among 1,700 cartridges, the closest by far are those of [**Zanac**](https://antxiko.github.io/Zanac-disassembly/), Compile's shooter, which came out a year later. The layout of each object matches: where the height, the drawing, the colour and the speed go. And runs of instructions match too, such as those that make an enemy white and set it flashing.
+It is **the engine of [Zanac](https://antxiko.github.io/Zanac-disassembly/)**, Compile's shooter, which came out a year later. We confirmed it with our own listings of that game:
 
-The likeliest thing is that it is **a shooter Compile was working on at the time**, left in memory when this ROM was put together. That it was Zanac itself cannot be stated for certain.
+- The fourth routine does the same things in the same order as one of the enemies in [Zanac's second version](https://antxiko.github.io/Zanac2-disassembly/), its number 2C: it comes in from the top, picks a speed, aims, turns white and starts flashing. Even the number that makes it flash is the same.
+- We looked for three of its habits in almost 8,000 cartridge and disk images. Apart from this cartridge and the compilations, **only the two Zanacs for the first MSX have all three**.
+
+But **it is not any Zanac that was published**: its drawings and speeds do not match any enemy in those two, in the MSX2 one or in the dump known as "Beta". The likeliest thing is that it is a piece of **Zanac still in the making**, left in memory when this ROM was put together. Whether it already had that name, we cannot know.
 
 ## Leftovers from Lode Runner II
 

@@ -30,9 +30,12 @@ Hay sesenta claves en la lista, pero el juego solo busca en las 59 primeras (`bu
 
 Entre los dibujos y el nivel 1 hay **233 bytes que no usa nadie** (0x8217). Casi todos son instrucciones, pero **de otro programa**: mueven objetos y llaman a rutinas que en este cartucho no existen. Se cortan a media instrucción justo donde empieza el nivel 1.
 
-Hemos buscado esos bytes en más de 35.000 imágenes de cartuchos, discos y cintas. Enteros solo están en las copias de este juego. Pero a trozos, entre 1.700 cartuchos, los que más se parecen con diferencia son los de [**Zanac**](https://antxiko.github.io/Zanac-disassembly/es/), el juego de naves de Compile que salió un año después. Coincide el reparto de cada objeto: dónde va la altura, el dibujo, el color, la velocidad. Y coinciden instrucciones seguidas, como las que ponen un enemigo blanco y lo hacen parpadear.
+Es **el motor de [Zanac](https://antxiko.github.io/Zanac-disassembly/es/)**, el juego de naves de Compile que salió un año después. Lo hemos confirmado con nuestros propios listados de ese juego:
 
-Lo más probable es que sea **un juego de naves en el que Compile trabajaba entonces**, y que quedara en la memoria al montar esta ROM. Que fuera el propio Zanac no se puede asegurar.
+- La cuarta rutina hace lo mismo y en el mismo orden que uno de los enemigos de [la segunda versión de Zanac](https://antxiko.github.io/Zanac2-disassembly/es/), el número 2C: sale por arriba, elige una velocidad, apunta, se pone blanco y empieza a parpadear. Hasta el número con el que parpadea es el mismo.
+- Hemos buscado tres de sus costumbres en casi 8.000 imágenes de cartuchos y discos. Aparte de este cartucho y de los recopilatorios, **solo los dos Zanac del primer MSX tienen las tres**.
+
+Pero **no es ningún Zanac de los que salieron**: sus dibujos y sus velocidades no casan con ningún enemigo de esos dos, ni del de MSX2, ni del volcado que se conoce como «Beta». Lo más probable es que sea un trozo de **Zanac a medio hacer**, que quedó en la memoria al montar esta ROM. Si ya se llamaba así, no se puede saber.
 
 ## Restos de Lode Runner II
 
